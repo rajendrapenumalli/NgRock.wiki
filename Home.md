@@ -18,10 +18,12 @@ $ unzip /path/to/ngrok.zip
 ```
 ./ngrok help
 ```
-5. To expose port 80 use following command
+5. To expose port 8080 use following command
 ```
-./ngrok http 80
+./ngrok http 8080
 ```
+![ngrockoutput](https://github.com/rajendrapenumalli/NgRock/blob/master/ngrockOutput.png)
+
 * Refer : https://ngrok.com/download
 
 
